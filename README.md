@@ -4,15 +4,9 @@
 
 Vince is a software engineer with 11+ years of experience building products that span consumer mobile applications used by millions and production-grade AI systems. Combining deep technical expertise with a business-oriented perspective, he has delivered technology solutions at GroupM and VML for brands including Heineken, FrieslandCampina, Sanofi, Unilever, Vespa and Techcombank. His current focus is AI engineering, LLMOps, and the design of scalable agentic systems that deliver real-world business value.
 
-<a href="https://dzedze.dev">
-  <img src="https://img.shields.io/badge/Chat%20with%20my ai-%2306B6D4?style=for-the-badge&logo=robot&logoColor=white" />
-</a>
-<a href="https://dzedze.dev">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/vincephucnguyen/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+[![Chat with my AI](https://img.shields.io/badge/Chat%20with%20my ai-%2306B6D4?style=for-the-badge&logo=robot&logoColor=white)](https://dzedze.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white)](https://dzedze.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincephucnguyen/)
 
 ---
 
@@ -109,6 +103,7 @@ PoC built with Solidity (Hardhat), React (4 actor interfaces), MetaMask/ethers.j
 
 ## 📫 Let's Connect
 
+[![Chat with my AI](https://img.shields.io/badge/Chat%20with%20my ai-%2306B6D4?style=for-the-badge&logo=robot&logoColor=white)](https://dzedze.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincephucnguyen/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white)](https://dzedze.dev)
 
