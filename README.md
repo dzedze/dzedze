@@ -2,9 +2,17 @@
 
 **AI Engineer · iOS Developer · Product Manager**
 
-Vince is a software engineer with 11+ years of experience building products that span consumer mobile applications used by millions and production-grade AI systems. Combining deep technical expertise with a business-oriented perspective, he has delivered technology solutions at GroupM and VML for brands including Heineken, FrieslandCampina, Sanofi, and Techcombank. His current focus is AI engineering, LLMOps, and the design of scalable agentic systems that deliver real-world business value.
+Vince is a software engineer with 11+ years of experience building products that span consumer mobile applications used by millions and production-grade AI systems. Combining deep technical expertise with a business-oriented perspective, he has delivered technology solutions at GroupM and VML for brands including Heineken, FrieslandCampina, Sanofi, Unilever, Vespa and Techcombank. His current focus is AI engineering, LLMOps, and the design of scalable agentic systems that deliver real-world business value.
 
-[Portfolio](https://none) · [LinkedIn](https://www.linkedin.com/in/vincephucnguyen/)
+<a href="https://dzedze.dev">
+  <img src="https://img.shields.io/badge/Chat%20with%20my ai-%2306B6D4?style=for-the-badge&logo=robot&logoColor=white" />
+</a>
+<a href="https://dzedze.dev">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/vincephucnguyen/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 ---
 
@@ -41,6 +49,7 @@ Vince is a software engineer with 11+ years of experience building products that
 ### AI & ML
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -101,7 +110,7 @@ PoC built with Solidity (Hardhat), React (4 actor interfaces), MetaMask/ethers.j
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincephucnguyen/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white)](https://web)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white)](https://dzedze.dev)
 
 ---
 
